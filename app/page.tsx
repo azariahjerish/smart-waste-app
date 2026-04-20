@@ -38,23 +38,25 @@ export default function Home() {
 
   return (
     <main className="min-h-screen bg-white dark:bg-zinc-950 text-zinc-900 dark:text-zinc-50 flex flex-col">
-      <header className="border-b border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 px-6 py-4 flex items-center justify-between">
-        <div className="flex items-center gap-2">
-          <div className="w-8 h-8 bg-emerald-600 rounded flex items-center justify-center">
+      <header className="border-b border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 px-4 sm:px-6 py-3 sm:py-4 flex items-center justify-between gap-2 overflow-hidden">
+        <div className="flex items-center gap-2 shrink overflow-hidden">
+          <div className="shrink-0 w-8 h-8 bg-emerald-600 rounded flex items-center justify-center">
             <svg className="w-5 h-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2"><path strokeLinecap="round" strokeLinejoin="round" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m-9 4h4m-2-2v4" /></svg>
           </div>
-          <span className="font-semibold text-lg tracking-tight">SmartWaste Enterprise</span>
+          <span className="font-semibold text-base sm:text-lg tracking-tight truncate">
+            SmartWaste <span className="hidden sm:inline">Enterprise</span>
+          </span>
         </div>
-        <div className="flex gap-4">
+        <div className="flex items-center gap-2 sm:gap-4 shrink-0">
           <Link
             href="/login"
-            className="text-sm font-medium hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors py-2"
+            className="text-xs sm:text-sm font-medium hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors py-2 whitespace-nowrap"
           >
             Log in
           </Link>
           <Link
             href="/signup"
-            className="rounded-md bg-emerald-600 px-4 py-2 text-sm font-semibold text-white hover:bg-emerald-500 transition-colors"
+            className="rounded-md bg-emerald-600 px-3 sm:px-4 py-1.5 sm:py-2 text-xs sm:text-sm font-semibold text-white hover:bg-emerald-500 transition-colors whitespace-nowrap"
           >
             Go to App
           </Link>
